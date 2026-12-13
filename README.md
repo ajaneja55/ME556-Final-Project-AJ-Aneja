@@ -21,6 +21,7 @@ The project is implemented in MATLAB. The script contains annotations describing
 ## Running the Simulation
 
 Download the MATLAB script, open it in MATLAB and run the script to execute the simulation and generate the corresponding figures.
+Alternatively the figures and simulation video are provided below.
 
 ## Results
 [Simulation Figures](INSERT_LINK)
