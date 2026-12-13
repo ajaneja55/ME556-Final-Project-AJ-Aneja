@@ -23,6 +23,6 @@ The project is implemented in MATLAB. The script contains annotations describing
 Download the MATLAB script, open it in MATLAB and run the script to execute the simulation and generate the corresponding figures.
 Alternatively the figures and simulation video are provided below.
 
-## [Results](Figures_ME556_finalproject)
+## Results
 [Simulation Figures](Figures_ME556_finalproject)
 [Simulation Videos](INSERT_LINK)
