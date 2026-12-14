@@ -12,7 +12,7 @@ This project implements autonomous navigation of a simulated differential-drive 
 - Differential-drive robot kinematics
 - A* path planning
 - LQR trajectory tracking
-- Dynamic obstacle avoidance and path replanning
+- Obstacle avoidance and path replanning
 
 ## Implementation
 
