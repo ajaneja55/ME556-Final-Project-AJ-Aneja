@@ -94,7 +94,7 @@ end
 
 % Adding obstacles that appear during the mission [x y radius time of appearance]
 world.newObs = [10.0 6.0 0.8 5;  % say if a pallet was placed in the center
-                18.6 6.0 0.8 15]; % a pigeon appeared and claimed this spot
+                18.6 6.0 0.8 15]; % a cart is placed or a pigeon appeared and claimed this spot
 
 %% 3) Run simulations (with and without replanning)
 simReplan = runSimulation(world, param, true);
@@ -372,8 +372,7 @@ function sim = runSimulation(world, param, replanEnabled)
     % Reference index which is independent of simulation step
     k = 1;
 
-    % Store plans in a cell array sin
-    % ce each plan can have a different length.
+    % Store plans in a cell array since each plan can have a different length.
     sim.plans{1} = ref;
     sim.closedNodes = closedNodes;
     sim.K0 = K;
@@ -452,8 +451,8 @@ function sim = runSimulation(world, param, replanEnabled)
         sim.clear(step)  = obstacleClearance(x, t, world, param);
 
         % State derivative estimate at the start of the time step
-        k1 = robotDynamics(x, u);  % Midpoint derivative using k1.
-        k2 = robotDynamics(x + 0.5*param.dt*k1, u);
+        k1 = robotDynamics(x, u);  
+        k2 = robotDynamics(x + 0.5*param.dt*k1, u);  % Midpoint derivative using k1.
         % Recalculate midpoint derivative using k2.
         k3 = robotDynamics(x + 0.5*param.dt*k2, u);
         % Estimate derivative at the end of the time step
