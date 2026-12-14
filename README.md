@@ -25,4 +25,4 @@ Alternatively the figures and simulation video are provided below.
 
 ## Results
 [Simulation Figures](Figures_ME556_finalproject)
-[Simulation Videos](https://youtu.be/AV2qwl_Y-a8)
+[Simulation Video](https://youtu.be/AV2qwl_Y-a8)
